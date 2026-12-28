@@ -63,7 +63,7 @@ See `StandardConjectures.lean`.
 - [CubicFourfold](https://github.com/BenFrohman/CubicFourfold)
 - [TateConjecture](https://github.com/BenFrohman/TateConjecture)
 - [DerivedCategories](https://github.com/BenFrohman/DerivedCategories)
-- [HODGE-DISPROOF](https://github.com/BenFrohman/HODGE-DISPROOF)
+- [hodge-counterexample-audit-schema](https://github.com/BenFrohman/hodge-counterexample-audit-schema)
 ## License
 
 Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under the Apache License, Version 2.0 (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)).
